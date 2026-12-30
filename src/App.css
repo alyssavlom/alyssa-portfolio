@@ -1064,30 +1064,147 @@ nav a:hover {
 
 
 
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
 
 
+/* TABLETS AND SMALL LAPTOPS */
+@media (max-width: 900px) {
 
-
-/*======= MEDIA QUERY =======*/
-@media (max-width: 768px) {
-  .hero h1 {
-    font-size: 48px;
+  /* NAVIGATION */
+  nav {
+    padding: 22px 5%;
+    flex-direction: column;
+    gap: 18px;
   }
 
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .brand-line {
+    width: 90px;
+  }
+
+
+  /* HERO */
   .hero {
-    padding: 5%;
+    padding: 50px 5%;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 7vw, 58px);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-eyebrow {
+    justify-content: center;
   }
 
   .hero-buttons {
-    flex-direction: column;
-    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
   }
-  
-  nav {
+
+  .hero-visual {
+    width: 80%;
+    transform: none;
+  }
+
+  .hero-side-text {
+    display: none;
+  }
+
+
+  /* ABOUT */
+  .about {
+    padding: 80px 0 60px;
+  }
+
+  .about-content {
     flex-direction: column;
-    padding: 5%;
-    align-items: center;
-    gap: 16px;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .about-visual,
+  .about-text {
+    width: 100%;
+  }
+
+  .about-visual img {
+    max-width: 400px;
+  }
+
+
+  /* PROJECTS */
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  /* SKILLS */
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+
+  /* CERTIFICATIONS */
+  .certificate-card {
+    flex-basis: 85%;
+  }
+
+  .lily {
+    width: 200px;
+  }
+
+
+  /* RESUME */
+  .resume-contents {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 35px;
+  }
+
+  .resume-text {
+    flex: 1;
+  }
+
+  .resume-preview iframe {
+    height: 600px;
+  }
+}
+
+
+/* MOBILE PHONES */
+@media (max-width: 600px) {
+
+  /* GENERAL */
+  .hero,
+  .projects,
+  .skills,
+  .certifications,
+  .resume {
+    padding: 60px 6%;
+  }
+
+
+  /* NAVIGATION */
+  nav {
+    padding: 20px 5%;
+    flex-direction: column;
+    gap: 18px;
   }
 
   nav h2 {
@@ -1095,16 +1212,324 @@ nav a:hover {
   }
 
   .nav-links {
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
   }
 
-  .hero-content {
-    flex-direction: column;
+  nav a {
+    font-size: 10px;
+    letter-spacing: 1px;
   }
 
-  .hero-visual {
+  .brand-line {
+    width: 55px;
+  }
+
+
+  /* HERO */
+  
+/* HERO */
+.hero {
+  padding: 55px 6% 75px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 35px;
+}
+
+.hero-text {
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: 43px;
+  line-height: 1.15;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero p:last-child {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.hero-eyebrow {
+  justify-content: center;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.hero-buttons a,
+.hero-buttons button {
+  width: auto;
+  min-width: 130px;
+  padding: 12px 18px;
+}
+
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  transform: none;
+}
+
+.hero-lily {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+.hero-visual::before {
+  width: 75%;
+  height: 110%;
+  top: 50%;
+  left: 50%;
+}
+
+.hero-side-text {
+  display: none;
+}
+
+
+  /* ABOUT */
+  .about {
+    padding: 70px 0 50px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    padding: 0 6%;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .about-visual,
+  .about-text {
     width: 100%;
   }
+
+  .about-visual img {
+    max-width: 400px;
+  }
+
+  .about-text h2 {
+    font-size: 40px;
+  }
+
+  .about-detail h3 {
+    font-size: 20px;
+  }
+
+
+  /* PROJECTS */
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-content h2 {
+    font-size: 40px;
+  }
+
+  .project-card {
+    padding: 15px;
+  }
+
+  .project-image {
+    height: 200px;
+  }
+
+
+  /* SKILLS */
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .skills-content h2 {
+    font-size: 40px;
+  }
+
+  .skill-card,
+  .skill-card-inner {
+    min-height: 250px;
+  }
+
+  .skill-card-front,
+  .skill-card-back {
+    padding: 22px;
+  }
+
+  .skill-card-title {
+    font-size: 29px;
+  }
+
+
+  /* CERTIFICATIONS */
+  .certifications-title h2 {
+    font-size: 40px;
+  }
+
+  .carousel-container {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .carousel-track {
+    gap: 12px;
+  }
+
+  .certificate-card {
+    flex: 0 0 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 20px;
+    min-height: 280px;
+  }
+
+  .certificate-card h3 {
+    font-size: 26px;
+    overflow-wrap: anywhere;
+  }
+
+  .certificate-card p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .certificate-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .lily {
+    width: 130px;
+    opacity: 0.35;
+  }
+
+  .lily-left {
+    left: -20%;
+  }
+
+  .lily-right {
+    right: -20%;
+  }
+
+  .carousel-controls button {
+    width: 40px;
+    height: 40px;
+  }
+
+
+  /* RESUME */
+  .resume-contents {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .resume-text {
+    flex: 1;
+  }
+
+  .resume-text h2 {
+    font-size: 40px;
+  }
+
+  .resume-preview iframe {
+    height: 450px;
+  }
+
+  .view-resume,
+  .download-resume {
+    margin-top: 15px;
+    margin-right: 5px;
+  }
+
+
+  /* CONTACT */
+  .contact {
+    padding: 60px 6% 25px;
+  }
+
+  .contact-content {
+    padding: 40px 0 60px;
+    margin-bottom: 20px;
+  }
+
+  .contact-content h2 {
+    font-size: 42px;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-links a {
+    text-align: center;
+  }
+
+  .contact-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
+}
+
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 380px) {
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .about-text h2,
+  .projects-content h2,
+  .skills-content h2,
+  .certifications-title h2,
+  .resume-text h2 {
+    font-size: 35px;
+  }
+
+  .contact-content h2 {
+    font-size: 36px;
+  }
+
+  .nav-links {
+    gap: 9px;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+/* ACCESSIBILITY: REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+
+  .skill-card-inner {
+    transition: none;
+  }
+
 }
