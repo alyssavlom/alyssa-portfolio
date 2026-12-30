@@ -89,7 +89,7 @@ function Projects() {
 
                         <div className="project-links">
                             <a 
-                                href="https://github.com/itis-4166-5166-fall-2026/section-051-final-project-alyssavlom"
+                                href="https://github.com/alyssavlom/alyssa-portfolio"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 >
